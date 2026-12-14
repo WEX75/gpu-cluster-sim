@@ -11,8 +11,8 @@ const char* SimException:: what() const noexcept {
 InvalidJobException::InvalidJobException(const
     std::string& details):SimException("Job Invalid: "+ details){}
 
-JobTooBigExceptions::JobTooBigException(const std::string&jobName, const int needed, const int available)
-    :SimException("Jobul '" + JobName + "' cere " + std::to_string(needed)
+JobTooBigException::JobTooBigException(const std::string&jobName, const int needed, const int available)
+    :SimException("Jobul '" + jobName + "' cere " + std::to_string(needed)
         +" GPU uri, dar clusterul are doar " + std::to_string(available)){}
 
 DuplicateJobException::DuplicateJobException(const std::string& jobName)

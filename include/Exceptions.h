@@ -47,7 +47,7 @@ public:
 //daca exista deja in coada/ in rulare cu un job de acelasi nume
 class DuplicateJobException: public SimException {
 public:
-    explicit DuplicatejobException(const std::string& jobName);
+    explicit DuplicateJobException(const std::string& jobName);
 };
 
 // daca user ul scrie ceva ce nu se poate citi
